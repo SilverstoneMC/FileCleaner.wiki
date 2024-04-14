@@ -1,1 +1,1 @@
-Welcome to the FileCleaner wiki!
+[Commands & Permissions](Commands-&-Permissions)
