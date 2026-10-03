@@ -1,11 +1,3 @@
-## BungeeCord commands
-Command | Description | Alias
--|-|-
-/filecleanerbungee cleannow | Force the file cleaning task | /fcb cleannow
-/filecleanerbungee reload | Reload the plugin | /fcb reload
-
----
-
 ## Paper commands
 Command | Description | Alias
 -|-|-
